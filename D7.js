@@ -27,7 +27,7 @@ console.log(generateArray());
 */
 
 function evenN(numbers) {
-  return numbers.filter((num) => num % 2 === 0);
+  return numbers.filter((number) => number % 2 === 0);
 }
 console.log(evenN([1, 2, 3, 4, 5, 6]));
 
@@ -35,22 +35,60 @@ console.log(evenN([1, 2, 3, 4, 5, 6]));
   Scrivi una funzione per sommare i numeri contenuti in un array
 */
 
+function sumN(numbers) {
+  let sum = 0;
+
+  for (let i = 0; i < numbers.length; i++) {
+    sum += numbers[i];
+  }
+
+  return sum;
+}
+
+console.log(sumN([1, 2, 3, 4, 5, 6]));
+
 /* ESERCIZIO 5 (reduce)
   Scrivi una funzione per sommare i numeri contenuti in un array
 */
 
+function sumArr(numbers) {} // DA FINIRE DOPO!!!
+
 /* ESERCIZIO 6 (map)
   Scrivi una funzione che, dato un array di soli numeri e un numero n come parametri, ritorni un secondo array con tutti i valori del precedente incrementati di n
 */
+
+function addToArr(array, n) {
+  return array.map((num) => num + n);
+}
+console.log(addToArr([1, 2, 3], 2));
 
 /* ESERCIZIO 7 (map)
   Scrivi una funzione che, dato un array di stringhe, ritorni un nuovo array contenente le lunghezze delle rispettive stringhe dell'array di partenza
   es.: ["EPICODE", "is", "great"] => [7, 2, 5]
 */
 
+function countLettersArr(strings) {
+  return strings.map((string) => string.length);
+}
+console.log(countLettersArr(["Buon", "Giorno"]));
+
 /* ESERCIZIO 8 (forEach o for)
   Scrivi una funzione per creare un array contenente tutti i valori DISPARI da 1 a 99.
 */
+
+function unevenN() {
+  const uneven = [];
+
+  for (let i = 1; i <= 99; i++) {
+    if (i % 2 !== 0) {
+      uneven.push(i);
+    }
+  }
+
+  return uneven;
+}
+
+console.log(unevenN());
 
 /* Questo array di film verrà usato negli esercizi a seguire. Non modificarlo e scorri oltre per riprendere gli esercizi :) */
 const movies = [
