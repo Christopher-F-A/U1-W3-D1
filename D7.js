@@ -3,18 +3,33 @@
   prima e gli ultimi 3 della seconda. Converti la stringa risultante in maiuscolo e mostrala con un console.log().
 */
 
-function concatString(string1, string2) {
-  const concat = string1 + string2;
+function concatStrings(string1, string2) {
+  const string = (string1.slice(0, 2) + string2.slice(-3)).toUpperCase();
+  console.log(string);
 }
-console.log("erba", "verde");
+concatStrings("Buon", "Giorno");
 
 /* ESERCIZIO 2 (for)
   Scrivi una funzione che torni un array di 10 elementi; ognuno di essi deve essere un valore random compreso tra 0 e 100 (incluso).
 */
 
+function generateArray() {
+  const arr = [];
+  for (let i = 0; i < 10; i++) {
+    arr.push(Math.floor(Math.random() * 101));
+  }
+  return arr;
+}
+console.log(generateArray());
+
 /* ESERCIZIO 3 (filter)
   Scrivi una funzione per ricavare solamente i valori PARI da un array composto da soli valori numerici
 */
+
+function evenN(numbers) {
+  return numbers.filter((num) => num % 2 === 0);
+}
+console.log(evenN([1, 2, 3, 4, 5, 6]));
 
 /* ESERCIZIO 4 (forEach)
   Scrivi una funzione per sommare i numeri contenuti in un array
